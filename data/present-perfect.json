@@ -1,0 +1,21 @@
+{
+  "topic": "현재완료",
+  "items": [
+    { "id": "pp-001", "level": "A2", "en": "I have lived in Seoul for ten years.", "ko": "나는 10년 동안 서울에 살아 왔다.", "tip": "기간 앞에는 for, 시작 시점 앞에는 since", "blanks": [{ "answer": "for", "options": ["for", "since", "during", "while"] }] },
+    { "id": "pp-002", "level": "A2", "en": "She has worked here since 2020.", "ko": "그녀는 2020년부터 여기서 일해 왔다.", "tip": "since + 시작 시점", "blanks": [{ "answer": "since", "options": ["since", "for", "from", "at"] }] },
+    { "id": "pp-003", "level": "A2", "en": "Have you ever been to Japan?", "ko": "일본에 가 본 적 있어?", "tip": "경험: have been to (have gone to는 '가 버렸다')", "blanks": [{ "answer": "been", "options": ["been", "gone", "went", "go"] }] },
+    { "id": "pp-004", "level": "A2", "en": "We have just finished our homework.", "ko": "우리는 막 숙제를 끝냈다.", "tip": "just: 막 ~했다", "blanks": [{ "answer": "just", "options": ["just", "yet", "ever", "since"] }] },
+    { "id": "pp-005", "level": "A2", "en": "He hasn't called me yet.", "ko": "그는 아직 나한테 전화하지 않았다.", "tip": "부정문 끝의 yet: 아직", "blanks": [{ "answer": "yet", "options": ["yet", "already", "just", "still"] }] },
+    { "id": "pp-006", "level": "A2", "en": "They have already left the office.", "ko": "그들은 이미 사무실을 떠났다.", "tip": "already: 이미 (긍정문)", "blanks": [{ "answer": "already", "options": ["already", "yet", "ever", "never"] }] },
+    { "id": "pp-007", "level": "B1", "en": "I have never seen such a beautiful sunset.", "ko": "나는 이렇게 아름다운 노을을 본 적이 없다.", "tip": "have + 과거분사(p.p.)", "blanks": [{ "answer": "seen", "options": ["seen", "saw", "see", "seeing"] }] },
+    { "id": "pp-008", "level": "B1", "en": "How long have you known each other?", "ko": "너희는 서로 안 지 얼마나 됐어?", "tip": "How long have you p.p.: 얼마나 오래 ~해 왔니", "blanks": [{ "answer": "known", "options": ["known", "knew", "know", "knowing"] }] },
+    { "id": "pp-009", "level": "B1", "en": "It has been raining since this morning.", "ko": "오늘 아침부터 계속 비가 오고 있다.", "tip": "현재완료진행: have been -ing", "blanks": [{ "answer": "been", "options": ["been", "be", "being", "was"] }] },
+    { "id": "pp-010", "level": "A2", "en": "My brother has lost his car keys again.", "ko": "우리 형이 또 차 열쇠를 잃어버렸다.", "tip": "결과: 잃어버려서 지금도 없음", "blanks": [{ "answer": "lost", "options": ["lost", "lose", "losing", "loses"] }] },
+    { "id": "pp-011", "level": "B1", "en": "She has been studying English for three hours.", "ko": "그녀는 세 시간째 영어를 공부하고 있다.", "tip": "현재완료진행: have been -ing", "blanks": [{ "answer": "studying", "options": ["studying", "studied", "study", "to study"] }] },
+    { "id": "pp-012", "level": "A2", "en": "I have visited that museum twice.", "ko": "나는 그 박물관에 두 번 가 봤다.", "tip": "경험 + 횟수(once, twice, three times)", "blanks": [{ "answer": "visited", "options": ["visited", "visit", "visiting", "was visited"] }] },
+    { "id": "pp-013", "level": "B1", "en": "The price of coffee has gone up a lot this year.", "ko": "올해 커피 가격이 많이 올랐다.", "tip": "go up → has gone up", "blanks": [{ "answer": "gone", "options": ["gone", "went", "go", "going"] }] },
+    { "id": "pp-014", "level": "B1", "en": "Have you finished the report I sent you?", "ko": "내가 보낸 보고서 다 끝냈어?", "tip": "완료: Have you p.p. ~?", "blanks": [{ "answer": "finished", "options": ["finished", "finish", "finishing", "to finish"] }] },
+    { "id": "pp-015", "level": "B1", "en": "We haven't seen each other since we graduated.", "ko": "우리는 졸업한 뒤로 서로 못 봤다.", "tip": "since 뒤에는 시점이나 절(주어+동사)이 온다", "blanks": [{ "answer": "since", "options": ["since", "for", "when", "after"] }] },
+    { "id": "pp-016", "level": "B1", "en": "This is the best movie I have ever watched.", "ko": "이건 내가 본 영화 중 최고다.", "tip": "최상급 + (that) I have ever p.p.", "blanks": [{ "answer": "ever", "options": ["ever", "never", "yet", "already"] }] }
+  ]
+}

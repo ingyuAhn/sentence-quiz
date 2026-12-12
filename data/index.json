@@ -1,0 +1,24 @@
+{
+  "version": "2026.12.13",
+  "packs": [
+    "present-perfect.json",
+    "present-perfect-2.json",
+    "tense.json",
+    "modal.json",
+    "relative.json",
+    "relative-2.json",
+    "passive.json",
+    "passive-2.json",
+    "conditional.json",
+    "conditional-2.json",
+    "infinitive-gerund.json",
+    "infinitive-gerund-2.json",
+    "participle.json",
+    "noun-clause.json",
+    "comparison.json",
+    "comparison-2.json",
+    "preposition.json",
+    "conjunction.json",
+    "determiner.json"
+  ]
+}

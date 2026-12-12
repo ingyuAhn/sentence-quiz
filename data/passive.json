@@ -1,0 +1,21 @@
+{
+  "topic": "수동태",
+  "items": [
+    { "id": "pas-001", "level": "A2", "en": "This bridge was built in 1990.", "ko": "이 다리는 1990년에 지어졌다.", "tip": "be + p.p.", "blanks": [{ "answer": "built", "options": ["built", "build", "building", "builds"] }] },
+    { "id": "pas-002", "level": "A2", "en": "English is spoken in many countries.", "ko": "영어는 많은 나라에서 쓰인다.", "tip": "speak - spoke - spoken", "blanks": [{ "answer": "spoken", "options": ["spoken", "speaks", "spoke", "speaking"] }] },
+    { "id": "pas-003", "level": "A2", "en": "The letter was written by my grandmother.", "ko": "그 편지는 우리 할머니가 쓰셨다.", "tip": "행위자는 by + 목적격", "blanks": [{ "answer": "by", "options": ["by", "with", "from", "of"] }] },
+    { "id": "pas-004", "level": "A2", "en": "The window was broken by the strong wind.", "ko": "창문이 강한 바람에 깨졌다.", "tip": "break - broke - broken", "blanks": [{ "answer": "broken", "options": ["broken", "broke", "break", "breaking"] }] },
+    { "id": "pas-005", "level": "B1", "en": "The meeting has been canceled because of the rain.", "ko": "비 때문에 회의가 취소되었다.", "tip": "현재완료 수동: have/has been p.p.", "blanks": [{ "answer": "been", "options": ["been", "being", "be", "was"] }] },
+    { "id": "pas-006", "level": "B1", "en": "A new hospital is being built near my house.", "ko": "우리 집 근처에 새 병원이 지어지고 있다.", "tip": "진행형 수동: be being p.p.", "blanks": [{ "answer": "being", "options": ["being", "been", "be", "to be"] }] },
+    { "id": "pas-007", "level": "B1", "en": "The results will be announced next week.", "ko": "결과는 다음 주에 발표될 것이다.", "tip": "조동사 + be + p.p.", "blanks": [{ "answer": "be", "options": ["be", "been", "being", "is"] }] },
+    { "id": "pas-008", "level": "B1", "en": "I was surprised at the news.", "ko": "나는 그 소식에 놀랐다.", "tip": "be surprised at: ~에 놀라다", "blanks": [{ "answer": "at", "options": ["at", "by", "with", "for"] }] },
+    { "id": "pas-009", "level": "B1", "en": "The mountain is covered with snow all year.", "ko": "그 산은 일 년 내내 눈으로 덮여 있다.", "tip": "be covered with: ~로 덮여 있다", "blanks": [{ "answer": "with", "options": ["with", "by", "of", "from"] }] },
+    { "id": "pas-010", "level": "A2", "en": "She is interested in classical music.", "ko": "그녀는 클래식 음악에 관심이 있다.", "tip": "감정을 느끼는 사람 → -ed", "blanks": [{ "answer": "interested", "options": ["interested", "interesting", "interest", "interests"] }] },
+    { "id": "pas-011", "level": "B1", "en": "The movie was so boring that I fell asleep.", "ko": "영화가 너무 지루해서 나는 잠들었다.", "tip": "감정을 일으키는 대상 → -ing", "blanks": [{ "answer": "boring", "options": ["boring", "bored", "bore", "bores"] }] },
+    { "id": "pas-012", "level": "A2", "en": "My bike was stolen last night.", "ko": "어젯밤에 내 자전거를 도둑맞았다.", "tip": "steal - stole - stolen", "blanks": [{ "answer": "stolen", "options": ["stolen", "stole", "steal", "stealing"] }] },
+    { "id": "pas-013", "level": "A2", "en": "This song is loved by people of all ages.", "ko": "이 노래는 모든 연령대의 사람들에게 사랑받는다.", "tip": "be + p.p. + by", "blanks": [{ "answer": "loved", "options": ["loved", "loving", "loves", "love"] }] },
+    { "id": "pas-014", "level": "B2", "en": "The children were taken care of by their aunt.", "ko": "아이들은 이모가 돌봤다.", "tip": "구동사 수동태: take care of → be taken care of by", "blanks": [{ "answer": "of", "options": ["of", "for", "with", "to"] }] },
+    { "id": "pas-015", "level": "B1", "en": "The cake must be kept in the fridge.", "ko": "케이크는 냉장고에 보관해야 한다.", "tip": "keep - kept - kept", "blanks": [{ "answer": "kept", "options": ["kept", "keep", "keeping", "keeps"] }] },
+    { "id": "pas-016", "level": "B2", "en": "He is said to be the richest man in town.", "ko": "그는 마을에서 가장 부자라고 한다.", "tip": "It is said that ~ = 주어 + is said to ~", "blanks": [{ "answer": "said", "options": ["said", "saying", "says", "say"] }] }
+  ]
+}

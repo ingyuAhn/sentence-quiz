@@ -1,0 +1,21 @@
+{
+  "topic": "to부정사·동명사",
+  "items": [
+    { "id": "ig-001", "level": "A2", "en": "I want to drink something cold.", "ko": "뭔가 차가운 걸 마시고 싶다.", "tip": "want + to부정사", "blanks": [{ "answer": "to drink", "options": ["to drink", "drinking", "drink", "drank"] }] },
+    { "id": "ig-002", "level": "A2", "en": "She enjoys reading books on weekends.", "ko": "그녀는 주말에 책 읽는 걸 즐긴다.", "tip": "enjoy + 동명사", "blanks": [{ "answer": "reading", "options": ["reading", "to read", "read", "reads"] }] },
+    { "id": "ig-003", "level": "A2", "en": "He decided to quit his job.", "ko": "그는 일을 그만두기로 결심했다.", "tip": "decide + to부정사", "blanks": [{ "answer": "to quit", "options": ["to quit", "quitting", "quit", "quits"] }] },
+    { "id": "ig-004", "level": "B1", "en": "Would you mind opening the window?", "ko": "창문 좀 열어 줄래요?", "tip": "mind + 동명사", "blanks": [{ "answer": "opening", "options": ["opening", "to open", "open", "opened"] }] },
+    { "id": "ig-005", "level": "B1", "en": "I am looking forward to seeing you again.", "ko": "다시 만나기를 기대하고 있어.", "tip": "look forward to + 동명사 (이 to는 전치사)", "blanks": [{ "answer": "seeing", "options": ["seeing", "see", "to see", "saw"] }] },
+    { "id": "ig-006", "level": "B1", "en": "Don't forget to lock the door.", "ko": "문 잠그는 거 잊지 마.", "tip": "forget to ~: (앞으로) ~할 것을 잊다", "blanks": [{ "answer": "to lock", "options": ["to lock", "locking", "lock", "locked"] }] },
+    { "id": "ig-007", "level": "B1", "en": "I remember meeting her at the party.", "ko": "나는 파티에서 그녀를 만났던 게 기억난다.", "tip": "remember -ing: (과거에) ~한 것을 기억하다", "blanks": [{ "answer": "meeting", "options": ["meeting", "to meet", "meet", "met"] }] },
+    { "id": "ig-008", "level": "B1", "en": "He stopped smoking last year.", "ko": "그는 작년에 담배를 끊었다.", "tip": "stop -ing: ~하던 것을 그만두다 (stop to ~는 '~하려고 멈추다')", "blanks": [{ "answer": "smoking", "options": ["smoking", "to smoke", "smoke", "smoked"] }] },
+    { "id": "ig-009", "level": "B1", "en": "It is important to drink enough water.", "ko": "물을 충분히 마시는 것이 중요하다.", "tip": "가주어 it ~ 진주어 to부정사", "blanks": [{ "answer": "to drink", "options": ["to drink", "drinks", "drank", "drunk"] }] },
+    { "id": "ig-010", "level": "A2", "en": "Swimming in the sea is a lot of fun.", "ko": "바다에서 수영하는 건 정말 재미있다.", "tip": "동명사 주어는 단수 취급", "blanks": [{ "answer": "Swimming", "options": ["Swimming", "Swim", "Swam", "Swims"] }] },
+    { "id": "ig-011", "level": "B1", "en": "I have a lot of work to do today.", "ko": "오늘 할 일이 많다.", "tip": "명사를 꾸미는 to부정사 (형용사적 용법)", "blanks": [{ "answer": "to do", "options": ["to do", "doing", "done", "do"] }] },
+    { "id": "ig-012", "level": "A2", "en": "She went to the library to borrow some books.", "ko": "그녀는 책을 빌리러 도서관에 갔다.", "tip": "목적의 to부정사: ~하기 위해", "blanks": [{ "answer": "to borrow", "options": ["to borrow", "borrowing", "borrowed", "borrow"] }] },
+    { "id": "ig-013", "level": "B2", "en": "He is used to getting up early.", "ko": "그는 일찍 일어나는 데 익숙하다.", "tip": "be used to -ing: ~에 익숙하다 (used to + 동사원형은 '~하곤 했다')", "blanks": [{ "answer": "getting", "options": ["getting", "get", "got", "gets"] }] },
+    { "id": "ig-014", "level": "B1", "en": "I'm sorry for being late.", "ko": "늦어서 미안해.", "tip": "전치사 뒤에는 동명사", "blanks": [{ "answer": "being", "options": ["being", "be", "been", "to be"] }] },
+    { "id": "ig-015", "level": "B1", "en": "This question is too difficult to answer.", "ko": "이 문제는 너무 어려워서 답할 수 없다.", "tip": "too ~ to ...: 너무 ~해서 …할 수 없다", "blanks": [{ "answer": "too", "options": ["too", "so", "very", "enough"] }] },
+    { "id": "ig-016", "level": "B1", "en": "She is old enough to drive a car.", "ko": "그녀는 운전할 수 있을 만큼 나이가 들었다.", "tip": "형용사 + enough to ~: ~할 만큼 충분히", "blanks": [{ "answer": "enough", "options": ["enough", "too", "so", "very"] }] }
+  ]
+}

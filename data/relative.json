@@ -1,0 +1,21 @@
+{
+  "topic": "관계사",
+  "items": [
+    { "id": "rel-001", "level": "A2", "en": "The man who lives next door is a doctor.", "ko": "옆집에 사는 남자는 의사다.", "tip": "사람 선행사 + 주격 관계대명사 who", "blanks": [{ "answer": "who", "options": ["who", "which", "whose", "what"] }] },
+    { "id": "rel-002", "level": "A2", "en": "This is the book which I bought yesterday.", "ko": "이게 내가 어제 산 책이다.", "tip": "사물 선행사 → which / that", "blanks": [{ "answer": "which", "options": ["which", "who", "where", "what"] }] },
+    { "id": "rel-003", "level": "B1", "en": "I have a friend whose father is a pilot.", "ko": "나는 아버지가 조종사인 친구가 있다.", "tip": "소유격 관계대명사 whose + 명사", "blanks": [{ "answer": "whose", "options": ["whose", "who", "which", "whom"] }] },
+    { "id": "rel-004", "level": "B1", "en": "This is the house where I was born.", "ko": "여기가 내가 태어난 집이다.", "tip": "장소 + 완전한 절 → 관계부사 where", "blanks": [{ "answer": "where", "options": ["where", "which", "when", "what"] }] },
+    { "id": "rel-005", "level": "B1", "en": "I remember the day when we first met.", "ko": "나는 우리가 처음 만난 날을 기억한다.", "tip": "시간 + 완전한 절 → 관계부사 when", "blanks": [{ "answer": "when", "options": ["when", "where", "which", "what"] }] },
+    { "id": "rel-006", "level": "B1", "en": "What I need now is a cup of coffee.", "ko": "지금 내게 필요한 건 커피 한 잔이다.", "tip": "선행사를 포함한 what = the thing that", "blanks": [{ "answer": "What", "options": ["What", "That", "Which", "It"] }] },
+    { "id": "rel-007", "level": "B1", "en": "Do you know the reason why she left early?", "ko": "그녀가 일찍 간 이유를 알아?", "tip": "the reason why ~: ~한 이유", "blanks": [{ "answer": "why", "options": ["why", "which", "where", "what"] }] },
+    { "id": "rel-008", "level": "B2", "en": "The girl to whom I spoke was very kind.", "ko": "내가 말을 건 그 소녀는 매우 친절했다.", "tip": "전치사 바로 뒤에는 whom (who, that 불가)", "blanks": [{ "answer": "whom", "options": ["whom", "who", "which", "that"] }] },
+    { "id": "rel-009", "level": "B1", "en": "The city which we visited last summer was beautiful.", "ko": "우리가 지난여름 방문한 도시는 아름다웠다.", "tip": "visited의 목적어가 빠진 불완전한 절 → where가 아니라 which", "blanks": [{ "answer": "which", "options": ["which", "where", "when", "who"] }] },
+    { "id": "rel-010", "level": "B1", "en": "She told me everything that she knew.", "ko": "그녀는 아는 것을 전부 나에게 말해 줬다.", "tip": "everything, all, nothing 뒤에는 that", "blanks": [{ "answer": "that", "options": ["that", "what", "who", "where"] }] },
+    { "id": "rel-011", "level": "B1", "en": "This is the restaurant that my parents like the most.", "ko": "여기가 우리 부모님이 가장 좋아하는 식당이다.", "tip": "like의 목적어가 빠짐 → that / which (where 아님)", "blanks": [{ "answer": "that", "options": ["that", "where", "what", "who"] }] },
+    { "id": "rel-012", "level": "A2", "en": "The students who passed the exam were very happy.", "ko": "시험에 합격한 학생들은 매우 기뻐했다.", "tip": "사람 선행사 + 주격 who", "blanks": [{ "answer": "who", "options": ["who", "which", "whose", "what"] }] },
+    { "id": "rel-013", "level": "B2", "en": "He said nothing, which made me angry.", "ko": "그는 아무 말도 하지 않았고, 그게 나를 화나게 했다.", "tip": "앞 문장 전체를 받는 계속적 용법 , which (that 불가)", "blanks": [{ "answer": "which", "options": ["which", "that", "what", "who"] }] },
+    { "id": "rel-014", "level": "A2", "en": "I don't understand what you are saying.", "ko": "네가 무슨 말을 하는지 모르겠어.", "tip": "선행사 없음 → what", "blanks": [{ "answer": "what", "options": ["what", "that", "which", "who"] }] },
+    { "id": "rel-015", "level": "B1", "en": "The bag I lost yesterday was found by a taxi driver.", "ko": "내가 어제 잃어버린 가방을 택시 기사가 찾았다.", "tip": "목적격 관계대명사(which/that)는 생략 가능", "blanks": [{ "answer": "found", "options": ["found", "find", "finding", "founded"] }] },
+    { "id": "rel-016", "level": "B1", "en": "Anyone who wants to join the club can apply online.", "ko": "동아리에 가입하고 싶은 사람은 누구나 온라인으로 신청할 수 있다.", "tip": "anyone + 주격 who", "blanks": [{ "answer": "who", "options": ["who", "which", "whose", "what"] }] }
+  ]
+}

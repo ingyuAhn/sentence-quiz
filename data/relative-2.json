@@ -1,0 +1,26 @@
+{
+  "topic": "관계사",
+  "items": [
+    { "id": "rel-101", "level": "A2", "en": "I have a cat that sleeps all day.", "ko": "나는 하루 종일 자는 고양이가 있다.", "tip": "동물 선행사 + 주격 관계대명사 that", "blanks": [{ "answer": "that", "options": ["that", "whose", "where", "what"] }] },
+    { "id": "rel-102", "level": "A2", "en": "The woman who called you is my aunt.", "ko": "너에게 전화한 여자는 우리 이모다.", "tip": "사람 선행사 + 주격 관계대명사 who", "blanks": [{ "answer": "who", "options": ["who", "which", "where", "whose"] }] },
+    { "id": "rel-103", "level": "A2", "en": "Is this the bus that goes to the airport?", "ko": "이게 공항에 가는 버스니?", "tip": "사물 선행사 + 주격 관계대명사 that", "blanks": [{ "answer": "that", "options": ["that", "who", "where", "what"] }] },
+    { "id": "rel-104", "level": "A2", "en": "She has a dog whose ears are very long.", "ko": "그녀는 귀가 아주 긴 개를 키운다.", "tip": "소유격 관계대명사 whose + 명사", "blanks": [{ "answer": "whose", "options": ["whose", "which", "who", "that"] }] },
+    { "id": "rel-105", "level": "A2", "en": "This is the park where we played as children.", "ko": "여기가 우리가 어릴 때 놀던 공원이다.", "tip": "장소 + 완전한 절 → where", "blanks": [{ "answer": "where", "options": ["where", "which", "when", "who"] }] },
+    { "id": "rel-106", "level": "A2", "en": "People who exercise regularly live longer.", "ko": "규칙적으로 운동하는 사람들은 더 오래 산다.", "tip": "사람 선행사 + 주격 관계대명사 who", "blanks": [{ "answer": "who", "options": ["who", "which", "whose", "where"] }] },
+    { "id": "rel-107", "level": "B1", "en": "Summer is the season when I feel happiest.", "ko": "여름은 내가 가장 행복하다고 느끼는 계절이다.", "tip": "시간(계절) + 완전한 절 → when", "blanks": [{ "answer": "when", "options": ["when", "where", "which", "what"] }] },
+    { "id": "rel-108", "level": "B1", "en": "That's not what I ordered.", "ko": "그건 내가 주문한 게 아니에요.", "tip": "선행사 없음 → what(~한 것)", "blanks": [{ "answer": "what", "options": ["what", "which", "that", "who"] }] },
+    { "id": "rel-109", "level": "B1", "en": "The phone that I bought last week stopped working.", "ko": "지난주에 산 휴대폰이 고장 났다.", "tip": "사물 선행사 + 목적격 관계대명사 that", "blanks": [{ "answer": "that", "options": ["that", "what", "where", "who"] }] },
+    { "id": "rel-110", "level": "B1", "en": "The teacher whom we respect most is retiring.", "ko": "우리가 가장 존경하는 선생님이 은퇴하신다.", "tip": "사람 선행사 + 목적격 관계대명사 whom", "blanks": [{ "answer": "whom", "options": ["whom", "which", "whose", "what"] }] },
+    { "id": "rel-111", "level": "B1", "en": "I can't find the keys which I left on the table.", "ko": "탁자 위에 둔 열쇠를 못 찾겠다.", "tip": "사물 선행사 + 목적격 관계대명사 which", "blanks": [{ "answer": "which", "options": ["which", "who", "what", "where"] }] },
+    { "id": "rel-112", "level": "B1", "en": "Seoul is the city where I spent my childhood.", "ko": "서울은 내가 어린 시절을 보낸 도시다.", "tip": "장소 + 완전한 절 → where", "blanks": [{ "answer": "where", "options": ["where", "which", "when", "what"] }] },
+    { "id": "rel-113", "level": "B1", "en": "He lent me some money, which was very kind.", "ko": "그가 나에게 돈을 좀 빌려줬는데, 그건 정말 친절한 일이었다.", "tip": "앞 문장 전체를 받는 계속적 용법 , which", "blanks": [{ "answer": "which", "options": ["which", "that", "what", "who"] }] },
+    { "id": "rel-114", "level": "B1", "en": "Whatever you decide, I will support you.", "ko": "네가 무엇을 결정하든 나는 너를 지지할 거야.", "tip": "whatever = 무엇을 ~하든", "blanks": [{ "answer": "Whatever", "options": ["Whatever", "Whoever", "Wherever", "Which"] }] },
+    { "id": "rel-115", "level": "B1", "en": "My brother, who lives in Busan, is a chef.", "ko": "부산에 사는 우리 형은 요리사다.", "tip": "콤마 뒤 계속적 용법 → that 불가", "blanks": [{ "answer": "who", "options": ["who", "that", "which", "whom"] }] },
+    { "id": "rel-116", "level": "B1", "en": "I'll never forget the moment when I first saw the ocean.", "ko": "나는 바다를 처음 본 순간을 절대 잊지 못할 거다.", "tip": "시간(순간) + 완전한 절 → when", "blanks": [{ "answer": "when", "options": ["when", "where", "which", "what"] }] },
+    { "id": "rel-117", "level": "B2", "en": "This is the chair on which my grandfather used to sit.", "ko": "이것은 할아버지가 앉곤 하시던 의자다.", "tip": "전치사 + which (전치사 뒤 that 불가)", "blanks": [{ "answer": "which", "options": ["which", "that", "whom", "what"] }] },
+    { "id": "rel-118", "level": "B2", "en": "She is the only person that I can trust.", "ko": "그녀는 내가 믿을 수 있는 유일한 사람이다.", "tip": "the only + 선행사 → that을 주로 씀", "blanks": [{ "answer": "that", "options": ["that", "which", "what", "whose"] }] },
+    { "id": "rel-119", "level": "B2", "en": "Whoever finishes first will get a prize.", "ko": "누구든 먼저 끝내는 사람이 상을 받는다.", "tip": "whoever = ~하는 사람은 누구든", "blanks": [{ "answer": "Whoever", "options": ["Whoever", "Whatever", "Wherever", "Who"] }] },
+    { "id": "rel-120", "level": "B2", "en": "He has two sons, both of whom are doctors.", "ko": "그는 아들이 둘 있는데, 둘 다 의사다.", "tip": "수량어 + of whom (계속적 용법)", "blanks": [{ "answer": "whom", "options": ["whom", "them", "who", "which"] }] },
+    { "id": "rel-121", "level": "B2", "en": "The town in which I grew up has changed a lot.", "ko": "내가 자란 마을은 많이 변했다.", "tip": "in which = where", "blanks": [{ "answer": "which", "options": ["which", "where", "that", "what"] }] }
+  ]
+}

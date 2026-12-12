@@ -1,0 +1,21 @@
+{
+  "topic": "비교",
+  "items": [
+    { "id": "cmp-001", "level": "A2", "en": "My brother is taller than my father.", "ko": "우리 형은 아버지보다 키가 크다.", "tip": "비교급 + than", "blanks": [{ "answer": "taller", "options": ["taller", "tall", "tallest", "more tall"] }] },
+    { "id": "cmp-002", "level": "A2", "en": "This is the most expensive watch in the store.", "ko": "이건 가게에서 가장 비싼 시계다.", "tip": "긴 형용사의 최상급: the most + 형용사", "blanks": [{ "answer": "most", "options": ["most", "more", "much", "very"] }] },
+    { "id": "cmp-003", "level": "A2", "en": "She runs as fast as her older sister.", "ko": "그녀는 언니만큼 빨리 달린다.", "tip": "as + 원급 + as", "blanks": [{ "answer": "fast", "options": ["fast", "faster", "fastest", "fastly"] }] },
+    { "id": "cmp-004", "level": "B1", "en": "Today is much colder than yesterday.", "ko": "오늘은 어제보다 훨씬 춥다.", "tip": "비교급 강조: much, even, far, a lot (very는 불가)", "blanks": [{ "answer": "much", "options": ["much", "very", "more", "so"] }] },
+    { "id": "cmp-005", "level": "B1", "en": "The more you practice, the better you get.", "ko": "연습할수록 더 잘하게 된다.", "tip": "the 비교급, the 비교급: ~할수록 더 …하다", "blanks": [{ "answer": "better", "options": ["better", "good", "best", "well"] }] },
+    { "id": "cmp-006", "level": "B1", "en": "Seoul is one of the largest cities in Asia.", "ko": "서울은 아시아에서 가장 큰 도시 중 하나다.", "tip": "one of the 최상급 + 복수명사", "blanks": [{ "answer": "cities", "options": ["cities", "city", "city's", "citys"] }] },
+    { "id": "cmp-007", "level": "B2", "en": "No other student in the class is as smart as Mina.", "ko": "반에서 미나만큼 똑똑한 학생은 없다.", "tip": "No other + 단수명사 + as 원급 as = 최상급 의미", "blanks": [{ "answer": "other", "options": ["other", "another", "others", "the other"] }] },
+    { "id": "cmp-008", "level": "B1", "en": "This bag is three times heavier than that one.", "ko": "이 가방은 저것보다 세 배 무겁다.", "tip": "배수 + 비교급 + than", "blanks": [{ "answer": "times", "options": ["times", "time", "timed", "timing"] }] },
+    { "id": "cmp-009", "level": "A2", "en": "I like summer better than winter.", "ko": "나는 겨울보다 여름이 더 좋다.", "tip": "than과 then을 헷갈리지 말 것", "blanks": [{ "answer": "than", "options": ["than", "then", "to", "as"] }] },
+    { "id": "cmp-010", "level": "A2", "en": "He is the funniest person I have ever met.", "ko": "그는 내가 만나 본 사람 중 가장 웃긴 사람이다.", "tip": "funny → funniest (y → iest)", "blanks": [{ "answer": "funniest", "options": ["funniest", "funnier", "funny", "more funny"] }] },
+    { "id": "cmp-011", "level": "A2", "en": "Your phone is newer than mine.", "ko": "네 폰이 내 것보다 새것이다.", "tip": "소유대명사 mine = my phone", "blanks": [{ "answer": "mine", "options": ["mine", "my", "me", "I"] }] },
+    { "id": "cmp-012", "level": "B1", "en": "It is getting warmer and warmer.", "ko": "날씨가 점점 따뜻해지고 있다.", "tip": "비교급 and 비교급: 점점 더 ~한", "blanks": [] },
+    { "id": "cmp-013", "level": "B1", "en": "This test was less difficult than I expected.", "ko": "이 시험은 생각보다 덜 어려웠다.", "tip": "less + 원급 + than: ~보다 덜 …한", "blanks": [{ "answer": "less", "options": ["less", "least", "fewer", "little"] }] },
+    { "id": "cmp-014", "level": "B1", "en": "Nothing is more important than health.", "ko": "건강보다 중요한 것은 없다.", "tip": "Nothing is 비교급 than ~ = 최상급 의미", "blanks": [{ "answer": "more", "options": ["more", "most", "much", "very"] }] },
+    { "id": "cmp-015", "level": "B1", "en": "She speaks English as well as a native speaker.", "ko": "그녀는 원어민만큼 영어를 잘한다.", "tip": "동사를 꾸미는 건 부사 well", "blanks": [{ "answer": "well", "options": ["well", "good", "better", "best"] }] },
+    { "id": "cmp-016", "level": "B2", "en": "The bigger the house is, the more expensive it is.", "ko": "집이 클수록 더 비싸다.", "tip": "the 비교급 + 주어 + 동사, the 비교급 + 주어 + 동사", "blanks": [{ "answer": "bigger", "options": ["bigger", "big", "biggest", "more big"] }] }
+  ]
+}

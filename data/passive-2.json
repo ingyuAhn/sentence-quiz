@@ -1,0 +1,26 @@
+{
+  "topic": "수동태",
+  "items": [
+    { "id": "pas-101", "level": "A2", "en": "This room is cleaned every day.", "ko": "이 방은 매일 청소된다.", "tip": "현재 수동태: am/is/are + p.p.", "blanks": [{ "answer": "cleaned", "options": ["cleaned", "cleaning", "clean", "cleans"] }] },
+    { "id": "pas-102", "level": "A2", "en": "The car was washed by my father.", "ko": "그 차는 아빠가 세차했다.", "tip": "과거 수동태: was/were + p.p.", "blanks": [{ "answer": "was", "options": ["was", "did", "were", "has"] }] },
+    { "id": "pas-103", "level": "A2", "en": "These shoes were made in Italy.", "ko": "이 신발은 이탈리아에서 만들어졌다.", "tip": "make - made - made", "blanks": [{ "answer": "made", "options": ["made", "make", "making", "makes"] }] },
+    { "id": "pas-104", "level": "A2", "en": "Our house was painted last month.", "ko": "우리 집은 지난달에 페인트칠이 되었다.", "tip": "과거 수동태: was + p.p.", "blanks": [{ "answer": "painted", "options": ["painted", "painting", "paint", "paints"] }] },
+    { "id": "pas-105", "level": "A2", "en": "Rice is grown in many parts of Asia.", "ko": "쌀은 아시아의 많은 지역에서 재배된다.", "tip": "grow - grew - grown", "blanks": [{ "answer": "grown", "options": ["grown", "grew", "growing", "grow"] }] },
+    { "id": "pas-106", "level": "A2", "en": "The store is closed on Sundays.", "ko": "그 가게는 일요일마다 문을 닫는다.", "tip": "단수 주어 + is + p.p.", "blanks": [{ "answer": "is", "options": ["is", "does", "has", "are"] }] },
+    { "id": "pas-107", "level": "B1", "en": "The package will be delivered tomorrow morning.", "ko": "택배는 내일 아침에 배달될 것이다.", "tip": "미래 수동태: will be + p.p.", "blanks": [{ "answer": "be", "options": ["be", "been", "being", "is"] }] },
+    { "id": "pas-108", "level": "B1", "en": "My phone is being repaired at the moment.", "ko": "내 휴대폰은 지금 수리 중이다.", "tip": "진행 수동태: be being + p.p.", "blanks": [{ "answer": "being", "options": ["being", "been", "be", "is"] }] },
+    { "id": "pas-109", "level": "B1", "en": "The thief has been caught by the police.", "ko": "도둑이 경찰에게 잡혔다.", "tip": "완료 수동태: have/has been + p.p.", "blanks": [{ "answer": "been", "options": ["been", "being", "be", "was"] }] },
+    { "id": "pas-110", "level": "B1", "en": "This problem can be solved easily.", "ko": "이 문제는 쉽게 해결될 수 있다.", "tip": "조동사 + be + p.p.", "blanks": [{ "answer": "solved", "options": ["solved", "solve", "solving", "to solve"] }] },
+    { "id": "pas-111", "level": "B1", "en": "I was born in a small town.", "ko": "나는 작은 마을에서 태어났다.", "tip": "태어나다 = be born", "blanks": [{ "answer": "born", "options": ["born", "bear", "bearing", "bore"] }] },
+    { "id": "pas-112", "level": "B1", "en": "The room was filled with smoke.", "ko": "방은 연기로 가득 찼다.", "tip": "be filled with = ~로 가득 차다", "blanks": [{ "answer": "with", "options": ["with", "to", "of", "at"] }] },
+    { "id": "pas-113", "level": "B1", "en": "Are you satisfied with your new job?", "ko": "새 직장에 만족하니?", "tip": "be satisfied with = ~에 만족하다", "blanks": [{ "answer": "satisfied", "options": ["satisfied", "satisfying", "satisfy", "satisfies"] }] },
+    { "id": "pas-114", "level": "B1", "en": "The castle is known for its beautiful garden.", "ko": "그 성은 아름다운 정원으로 유명하다.", "tip": "be known for = ~로 유명하다", "blanks": [{ "answer": "for", "options": ["for", "to", "as", "with"] }] },
+    { "id": "pas-115", "level": "B1", "en": "Smoking is not allowed in this building.", "ko": "이 건물에서는 흡연이 허용되지 않는다.", "tip": "수동태 부정: be not + p.p.", "blanks": [{ "answer": "allowed", "options": ["allowed", "allowing", "allow", "allows"] }] },
+    { "id": "pas-116", "level": "B1", "en": "When was this picture taken?", "ko": "이 사진은 언제 찍혔니?", "tip": "의문사 + was + 주어 + p.p.?", "blanks": [{ "answer": "taken", "options": ["taken", "took", "taking", "take"] }] },
+    { "id": "pas-117", "level": "B2", "en": "The report should have been finished yesterday.", "ko": "그 보고서는 어제 끝났어야 했다.", "tip": "should have been + p.p. = ~되었어야 했다", "blanks": [{ "answer": "been", "options": ["been", "be", "being", "was"] }] },
+    { "id": "pas-118", "level": "B2", "en": "I had my hair cut yesterday.", "ko": "나는 어제 머리를 잘랐다.", "tip": "have + 목적어 + p.p. (남에게 시켜서)", "blanks": [{ "answer": "cut", "options": ["cut", "cutting", "to cut", "cuts"] }] },
+    { "id": "pas-119", "level": "B2", "en": "He was made to wait for two hours.", "ko": "그는 두 시간 동안 기다려야 했다.", "tip": "사역동사 수동태: be made to + 동사원형", "blanks": [{ "answer": "to wait", "options": ["to wait", "wait", "waited", "waits"] }] },
+    { "id": "pas-120", "level": "B2", "en": "It is believed that the painting is fake.", "ko": "그 그림은 가짜라고 여겨진다.", "tip": "It is believed that ~ = ~라고 여겨진다", "blanks": [{ "answer": "believed", "options": ["believed", "believing", "believe", "belief"] }] },
+    { "id": "pas-121", "level": "B2", "en": "The new rules are going to be introduced next year.", "ko": "새 규칙이 내년에 도입될 예정이다.", "tip": "be going to be + p.p.", "blanks": [{ "answer": "introduced", "options": ["introduced", "introducing", "introduce", "introduces"] }] }
+  ]
+}

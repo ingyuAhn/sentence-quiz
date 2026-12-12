@@ -1,0 +1,20 @@
+{
+  "topic": "가정법",
+  "items": [
+    { "id": "con-001", "level": "A2", "en": "If it rains tomorrow, we will stay at home.", "ko": "내일 비가 오면 우리는 집에 있을 거다.", "tip": "조건의 if절은 미래라도 현재시제", "blanks": [{ "answer": "rains", "options": ["rains", "will rain", "rained", "rain"] }] },
+    { "id": "con-002", "level": "B1", "en": "If I were you, I would take the job.", "ko": "내가 너라면 그 일을 맡겠어.", "tip": "가정법 과거: be동사는 주어와 상관없이 were", "blanks": [{ "answer": "were", "options": ["were", "am", "be", "had been"] }] },
+    { "id": "con-003", "level": "B1", "en": "If I had more time, I would learn to play the guitar.", "ko": "시간이 더 있다면 기타를 배울 텐데.", "tip": "가정법 과거: If + 과거, would + 동사원형", "blanks": [{ "answer": "had", "options": ["had", "have", "have had", "will have"] }] },
+    { "id": "con-004", "level": "B2", "en": "If she had studied harder, she would have passed the exam.", "ko": "그녀가 더 열심히 공부했더라면 시험에 붙었을 텐데.", "tip": "가정법 과거완료: If + had p.p., would have p.p.", "blanks": [{ "answer": "had studied", "options": ["had studied", "studied", "has studied", "would study"] }] },
+    { "id": "con-005", "level": "B1", "en": "I wish I could speak French fluently.", "ko": "프랑스어를 유창하게 할 수 있으면 좋을 텐데.", "tip": "I wish + 가정법 과거: 현재 이룰 수 없는 소망", "blanks": [{ "answer": "could", "options": ["could", "can", "will", "may"] }] },
+    { "id": "con-006", "level": "A2", "en": "If you heat ice, it melts.", "ko": "얼음을 데우면 녹는다.", "tip": "일반적 사실: If + 현재, 현재", "blanks": [{ "answer": "melts", "options": ["melts", "melted", "would melt", "melting"] }] },
+    { "id": "con-007", "level": "B1", "en": "If I won the lottery, I would travel around the world.", "ko": "복권에 당첨된다면 세계 여행을 할 텐데.", "tip": "가정법 과거: 주절은 would + 동사원형", "blanks": [{ "answer": "would", "options": ["would", "will", "can", "am going to"] }] },
+    { "id": "con-008", "level": "B1", "en": "Unless you hurry, you will miss the bus.", "ko": "서두르지 않으면 버스를 놓칠 거야.", "tip": "unless = if ~ not", "blanks": [{ "answer": "Unless", "options": ["Unless", "If", "Because", "Although"] }] },
+    { "id": "con-009", "level": "B2", "en": "He talks as if he knew everything.", "ko": "그는 마치 모든 걸 아는 것처럼 말한다.", "tip": "as if + 가정법 과거: 마치 ~인 것처럼", "blanks": [{ "answer": "knew", "options": ["knew", "knows", "has known", "know"] }] },
+    { "id": "con-010", "level": "B2", "en": "Without your help, I would have failed.", "ko": "네 도움이 없었다면 나는 실패했을 거야.", "tip": "Without ~ = If it had not been for ~", "blanks": [{ "answer": "Without", "options": ["Without", "With", "Unless", "Except"] }] },
+    { "id": "con-011", "level": "B2", "en": "If it had not snowed, we would have gone hiking.", "ko": "눈이 오지 않았다면 우리는 등산을 갔을 텐데.", "tip": "would have + p.p.", "blanks": [{ "answer": "gone", "options": ["gone", "went", "go", "going"] }] },
+    { "id": "con-012", "level": "B1", "en": "What would you do if you saw a ghost?", "ko": "유령을 본다면 너는 뭘 할 거야?", "tip": "가정법 과거: if절은 과거형", "blanks": [{ "answer": "saw", "options": ["saw", "see", "will see", "seen"] }] },
+    { "id": "con-013", "level": "B2", "en": "I wish I had listened to my mother.", "ko": "엄마 말을 들었더라면 좋았을 텐데.", "tip": "I wish + had p.p.: 과거 일에 대한 후회", "blanks": [{ "answer": "had listened", "options": ["had listened", "listened", "have listened", "would listen"] }] },
+    { "id": "con-014", "level": "A2", "en": "If you need any help, just call me.", "ko": "도움이 필요하면 그냥 전화해.", "tip": "조건의 if절은 현재시제", "blanks": [{ "answer": "need", "options": ["need", "will need", "needed", "needing"] }] },
+    { "id": "con-015", "level": "B2", "en": "It is time we went home.", "ko": "이제 집에 갈 시간이야.", "tip": "It is time + 주어 + 과거동사", "blanks": [{ "answer": "went", "options": ["went", "go", "will go", "have gone"] }] }
+  ]
+}

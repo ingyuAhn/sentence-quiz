@@ -1,0 +1,26 @@
+{
+  "topic": "비교",
+  "items": [
+    { "id": "cmp-101", "level": "A2", "en": "My room is smaller than my sister's room.", "ko": "내 방은 언니 방보다 작다.", "tip": "비교급: 형용사-er + than", "blanks": [{ "answer": "smaller", "options": ["smaller", "small", "smallest", "more small"] }] },
+    { "id": "cmp-102", "level": "A2", "en": "Winter is the coldest season of the year.", "ko": "겨울은 일 년 중 가장 추운 계절이다.", "tip": "최상급: the + 형용사-est", "blanks": [{ "answer": "coldest", "options": ["coldest", "colder", "cold", "most cold"] }] },
+    { "id": "cmp-103", "level": "A2", "en": "This book is more interesting than the movie.", "ko": "이 책이 영화보다 더 재미있다.", "tip": "긴 형용사의 비교급: more + 원급", "blanks": [{ "answer": "more", "options": ["more", "most", "very", "many"] }] },
+    { "id": "cmp-104", "level": "A2", "en": "Jiho is the youngest of the three brothers.", "ko": "지호는 세 형제 중 막내다.", "tip": "최상급 + of + 복수 명사", "blanks": [{ "answer": "of", "options": ["of", "in", "than", "at"] }] },
+    { "id": "cmp-105", "level": "A2", "en": "My bag is not as big as yours.", "ko": "내 가방은 네 것만큼 크지 않다.", "tip": "not as ~ as + 소유대명사", "blanks": [{ "answer": "yours", "options": ["yours", "your", "you", "your's"] }] },
+    { "id": "cmp-106", "level": "A2", "en": "Which is cheaper, the bus or the subway?", "ko": "버스와 지하철 중 어느 것이 더 싸?", "tip": "둘 중 비교: Which is + 비교급", "blanks": [{ "answer": "cheaper", "options": ["cheaper", "cheap", "cheaply", "more cheap"] }] },
+    { "id": "cmp-107", "level": "B1", "en": "This is the worst traffic jam I have seen.", "ko": "이건 내가 본 것 중 최악의 교통 체증이다.", "tip": "bad - worse - worst (불규칙)", "blanks": [{ "answer": "worst", "options": ["worst", "baddest", "worse", "bad"] }] },
+    { "id": "cmp-108", "level": "B1", "en": "He drives more carefully than his wife.", "ko": "그는 아내보다 더 조심스럽게 운전한다.", "tip": "부사의 비교급: more + 부사", "blanks": [{ "answer": "carefully", "options": ["carefully", "careful", "carefuller", "care"] }] },
+    { "id": "cmp-109", "level": "B1", "en": "The new phone is far better than the old one.", "ko": "새 휴대폰이 예전 것보다 훨씬 좋다.", "tip": "비교급 강조: far, much (very X)", "blanks": [{ "answer": "far", "options": ["far", "very", "more", "many"] }] },
+    { "id": "cmp-110", "level": "B1", "en": "Mount Everest is the highest mountain in the world.", "ko": "에베레스트산은 세계에서 가장 높은 산이다.", "tip": "최상급 + in + 장소", "blanks": [{ "answer": "highest", "options": ["highest", "higher", "high", "most high"] }] },
+    { "id": "cmp-111", "level": "B1", "en": "She has twice as many books as I do.", "ko": "그녀는 나보다 책이 두 배 많다.", "tip": "배수 + as many + 셀 수 있는 명사 + as", "blanks": [{ "answer": "many", "options": ["many", "much", "more", "most"] }] },
+    { "id": "cmp-112", "level": "B1", "en": "Please come as soon as possible.", "ko": "가능한 한 빨리 와 주세요.", "tip": "as ~ as possible: 가능한 한 ~하게", "blanks": [{ "answer": "possible", "options": ["possible", "possibly", "can", "able"] }] },
+    { "id": "cmp-113", "level": "B1", "en": "Minsu is the second tallest student in our class.", "ko": "민수는 우리 반에서 두 번째로 키가 크다.", "tip": "the + 서수 + 최상급", "blanks": [{ "answer": "second", "options": ["second", "two", "twice", "double"] }] },
+    { "id": "cmp-114", "level": "B1", "en": "Your idea is a lot better than mine.", "ko": "네 아이디어가 내 것보다 훨씬 낫다.", "tip": "비교급 강조: a lot, much, far", "blanks": [{ "answer": "a lot", "options": ["a lot", "very", "many", "so"] }] },
+    { "id": "cmp-115", "level": "B1", "en": "It is the least expensive hotel in the area.", "ko": "그곳은 이 지역에서 가장 저렴한 호텔이다.", "tip": "the least + 원급: 가장 덜 ~한", "blanks": [{ "answer": "least", "options": ["least", "less", "little", "fewest"] }] },
+    { "id": "cmp-116", "level": "B1", "en": "Who is older, you or your cousin?", "ko": "너랑 네 사촌 중 누가 나이가 더 많아?", "tip": "둘 중 비교: Who is + 비교급", "blanks": [{ "answer": "older", "options": ["older", "old", "more old", "oldly"] }] },
+    { "id": "cmp-117", "level": "B2", "en": "This is by far the best pizza in town.", "ko": "이건 단연 이 동네 최고의 피자다.", "tip": "최상급 강조: by far", "blanks": [{ "answer": "by far", "options": ["by far", "very", "much more", "so"] }] },
+    { "id": "cmp-118", "level": "B2", "en": "She is superior to her rivals in skill.", "ko": "그녀는 기술 면에서 경쟁자들보다 뛰어나다.", "tip": "superior to: than 대신 to", "blanks": [{ "answer": "to", "options": ["to", "than", "from", "over"] }] },
+    { "id": "cmp-119", "level": "B2", "en": "She is smarter than any other student in her class.", "ko": "그녀는 반에서 다른 어떤 학생보다 똑똑하다.", "tip": "비교급 + than any other + 단수 명사", "blanks": [{ "answer": "other", "options": ["other", "others", "another", "more"] }] },
+    { "id": "cmp-120", "level": "B2", "en": "This year's sales were slightly lower than last year's.", "ko": "올해 매출은 작년보다 약간 낮았다.", "tip": "비교급 앞 slightly: 약간", "blanks": [{ "answer": "slightly", "options": ["slightly", "very", "most", "many"] }] },
+    { "id": "cmp-121", "level": "B2", "en": "Her latest novel is inferior to her first one.", "ko": "그녀의 최신 소설은 첫 소설보다 못하다.", "tip": "inferior to: ~보다 못한 (than X)", "blanks": [{ "answer": "inferior", "options": ["inferior", "worse", "lower", "less"] }] }
+  ]
+}

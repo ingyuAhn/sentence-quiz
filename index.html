@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>문장 퀴즈</title>
+  <meta name="theme-color" content="#1f6f5c">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <!-- 홈 -->
+    <section id="home" class="screen">
+      <header class="top">
+        <h1>문장 퀴즈</h1>
+        <p class="sub">문장 배열 · 빈칸 채우기로 문법 익히기</p>
+      </header>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="block">
+        <h2>문제 유형</h2>
+        <div class="seg" id="typeSeg">
+          <button data-type="mix" class="on">섞어서</button>
+          <button data-type="arrange">문장 배열</button>
+          <button data-type="blank">빈칸</button>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2>문법 주제 <small id="topicHint">전체</small></h2>
+        <div class="chips" id="topics"></div>
+      </div>
+
+      <div class="block">
+        <h2>난이도</h2>
+        <div class="seg" id="levelSeg">
+          <button data-level="all" class="on">전체</button>
+          <button data-level="A2">초급</button>
+          <button data-level="B1">중급</button>
+          <button data-level="B2">상급</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="startBtn">10문제 시작</button>
+        <button class="btn ghost" id="reviewBtn">오답만 다시 풀기 <span id="wrongCount"></span></button>
+      </div>
+
+      <footer class="foot">
+        <span id="dataInfo"></span>
+        <button class="link" id="resetBtn">기록 초기화</button>
+      </footer>
+    </section>
+
+    <!-- 퀴즈 -->
+    <section id="quiz" class="screen hidden">
+      <div class="qbar">
+        <button class="icon" id="quitBtn" aria-label="그만하기">✕</button>
+        <div class="progress"><div id="progFill"></div></div>
+        <span id="progText"></span>
+      </div>
+
+      <div class="qmeta"><span id="qType"></span><span id="qTopic"></span></div>
+      <p class="ko" id="qKo"></p>
+
+      <!-- 문장 배열 -->
+      <div id="arrangeBox" class="hidden">
+        <div class="answer" id="answerArea"></div>
+        <div class="bank" id="bankArea"></div>
+      </div>
+
+      <!-- 빈칸 -->
+      <div id="blankBox" class="hidden">
+        <p class="sentence" id="blankSentence"></p>
+        <div class="options" id="options"></div>
+      </div>
+
+      <div class="feedback hidden" id="feedback">
+        <div class="fb-head" id="fbHead"></div>
+        <p class="fb-en" id="fbEn"></p>
+        <p class="fb-tip" id="fbTip"></p>
+        <button class="speak" id="speakBtn">🔊 소리 듣기</button>
+      </div>
+
+      <div class="bottom">
+        <button class="btn primary" id="checkBtn" disabled>확인</button>
+      </div>
+    </section>
+
+    <!-- 결과 -->
+    <section id="result" class="screen hidden">
+      <div class="score">
+        <div class="big" id="scoreBig"></div>
+        <p id="scoreMsg"></p>
+      </div>
+      <ul class="wronglist" id="wrongList"></ul>
+      <div class="actions">
+        <button class="btn primary" id="againBtn">한 세트 더</button>
+        <button class="btn ghost" id="homeBtn">처음으로</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

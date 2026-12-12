@@ -1,0 +1,26 @@
+{
+  "topic": "to부정사·동명사",
+  "items": [
+    { "id": "ig-101", "level": "A2", "en": "My mom told me to clean my room.", "ko": "엄마가 나에게 방을 청소하라고 말씀하셨다.", "tip": "tell + 목적어 + to부정사", "blanks": [{ "answer": "to clean", "options": ["to clean", "cleaning", "clean", "cleaned"] }] },
+    { "id": "ig-102", "level": "A2", "en": "I hope to see you again soon.", "ko": "곧 다시 만나길 바라.", "tip": "hope + to부정사", "blanks": [{ "answer": "to see", "options": ["to see", "seeing", "see", "saw"] }] },
+    { "id": "ig-103", "level": "A2", "en": "He finished writing the report at midnight.", "ko": "그는 자정에 보고서 쓰기를 끝냈다.", "tip": "finish + 동명사", "blanks": [{ "answer": "writing", "options": ["writing", "to write", "write", "wrote"] }] },
+    { "id": "ig-104", "level": "A2", "en": "Thank you for helping me with my bag.", "ko": "가방 드는 걸 도와줘서 고마워.", "tip": "Thank you for + 동명사", "blanks": [{ "answer": "helping", "options": ["helping", "to help", "help", "helped"] }] },
+    { "id": "ig-105", "level": "A2", "en": "She is good at drawing animals.", "ko": "그녀는 동물을 잘 그린다.", "tip": "전치사(at) 뒤에는 동명사", "blanks": [{ "answer": "drawing", "options": ["drawing", "to draw", "draw", "drew"] }] },
+    { "id": "ig-106", "level": "A2", "en": "We plan to visit our grandparents this weekend.", "ko": "우리는 이번 주말에 조부모님을 찾아뵐 계획이다.", "tip": "plan + to부정사", "blanks": [{ "answer": "to visit", "options": ["to visit", "visiting", "visit", "visited"] }] },
+    { "id": "ig-107", "level": "B1", "en": "The doctor advised him to get more exercise.", "ko": "의사는 그에게 운동을 더 하라고 조언했다.", "tip": "advise + 목적어 + to부정사", "blanks": [{ "answer": "to get", "options": ["to get", "getting", "get", "got"] }] },
+    { "id": "ig-108", "level": "B1", "en": "I'd like you to meet my friend Sora.", "ko": "내 친구 소라를 소개할게.", "tip": "would like + 목적어 + to부정사", "blanks": [{ "answer": "to meet", "options": ["to meet", "meeting", "meet", "met"] }] },
+    { "id": "ig-109", "level": "B1", "en": "He avoided answering my question.", "ko": "그는 내 질문에 대답하는 것을 피했다.", "tip": "avoid + 동명사", "blanks": [{ "answer": "answering", "options": ["answering", "to answer", "answer", "answered"] }] },
+    { "id": "ig-110", "level": "B1", "en": "Do you know how to use this machine?", "ko": "이 기계 사용하는 법 알아?", "tip": "how + to부정사: ~하는 방법", "blanks": [{ "answer": "how", "options": ["how", "what", "why", "which"] }] },
+    { "id": "ig-111", "level": "B1", "en": "My father let me drive his new car.", "ko": "아버지가 새 차를 운전하게 해 주셨다.", "tip": "사역동사 let + 목적어 + 동사원형", "blanks": [{ "answer": "drive", "options": ["drive", "to drive", "driving", "drove"] }] },
+    { "id": "ig-112", "level": "B1", "en": "She kept talking during the whole movie.", "ko": "그녀는 영화 내내 계속 떠들었다.", "tip": "keep + 동명사: 계속 ~하다", "blanks": [{ "answer": "talking", "options": ["talking", "to talk", "talk", "talked"] }] },
+    { "id": "ig-113", "level": "B1", "en": "I'm thinking about changing my hairstyle.", "ko": "나는 머리 스타일을 바꿀까 생각 중이다.", "tip": "전치사(about) 뒤에는 동명사", "blanks": [{ "answer": "changing", "options": ["changing", "to change", "change", "changed"] }] },
+    { "id": "ig-114", "level": "B1", "en": "He promised not to be late again.", "ko": "그는 다시는 늦지 않겠다고 약속했다.", "tip": "to부정사의 부정: not + to부정사", "blanks": [{ "answer": "not to be", "options": ["not to be", "to not being", "not being", "don't be"] }] },
+    { "id": "ig-115", "level": "B1", "en": "It was kind of you to help me.", "ko": "나를 도와주다니 너는 친절하구나.", "tip": "성격 형용사 + of + 사람 + to부정사", "blanks": [{ "answer": "of", "options": ["of", "for", "to", "with"] }] },
+    { "id": "ig-116", "level": "B1", "en": "I can't afford to buy a new laptop.", "ko": "나는 새 노트북을 살 여유가 없다.", "tip": "afford + to부정사", "blanks": [{ "answer": "to buy", "options": ["to buy", "buying", "buy", "bought"] }] },
+    { "id": "ig-117", "level": "B2", "en": "I regret telling him my secret.", "ko": "그에게 내 비밀을 말한 것을 후회한다.", "tip": "regret -ing: ~한 것을 후회하다", "blanks": [{ "answer": "telling", "options": ["telling", "to telling", "tell", "told"] }] },
+    { "id": "ig-118", "level": "B2", "en": "She objected to being treated like a child.", "ko": "그녀는 어린애 취급 받는 것에 반대했다.", "tip": "object to + 동명사 (to는 전치사)", "blanks": [{ "answer": "being", "options": ["being", "be", "been", "to be"] }] },
+    { "id": "ig-119", "level": "B2", "en": "There is no point in arguing with him.", "ko": "그와 말다툼해 봐야 소용없다.", "tip": "There is no point in -ing: ~해도 소용없다", "blanks": [{ "answer": "arguing", "options": ["arguing", "to argue", "argue", "argued"] }] },
+    { "id": "ig-120", "level": "B2", "en": "The teacher made the students rewrite their essays.", "ko": "선생님은 학생들에게 에세이를 다시 쓰게 했다.", "tip": "사역동사 make + 목적어 + 동사원형", "blanks": [{ "answer": "rewrite", "options": ["rewrite", "to rewrite", "rewriting", "rewrote"] }] },
+    { "id": "ig-121", "level": "B2", "en": "I can't help laughing when I see his face.", "ko": "그의 얼굴을 보면 웃지 않을 수 없다.", "tip": "can't help -ing: ~하지 않을 수 없다", "blanks": [{ "answer": "laughing", "options": ["laughing", "to laugh", "laugh", "laughed"] }] }
+  ]
+}

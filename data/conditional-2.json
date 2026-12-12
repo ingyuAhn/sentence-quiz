@@ -1,0 +1,26 @@
+{
+  "topic": "가정법",
+  "items": [
+    { "id": "con-101", "level": "A2", "en": "If you mix red and blue, you get purple.", "ko": "빨강과 파랑을 섞으면 보라색이 된다.", "tip": "일반적 사실: If + 현재, 현재", "blanks": [{ "answer": "get", "options": ["get", "got", "would get", "had got"] }] },
+    { "id": "con-102", "level": "A2", "en": "If I see Tom, I will tell him the news.", "ko": "톰을 보면 그 소식을 전해 줄게.", "tip": "조건절에서는 미래도 현재시제", "blanks": [{ "answer": "see", "options": ["see", "will see", "saw", "had seen"] }] },
+    { "id": "con-103", "level": "A2", "en": "We will go to the beach if it is sunny.", "ko": "날씨가 맑으면 우리는 해변에 갈 것이다.", "tip": "if절은 현재시제, 주절은 will", "blanks": [{ "answer": "is", "options": ["is", "will be", "was", "were"] }] },
+    { "id": "con-104", "level": "A2", "en": "If you are tired, you should go to bed early.", "ko": "피곤하면 일찍 자는 게 좋아.", "tip": "If + 현재, should + 동사원형 (조언)", "blanks": [{ "answer": "should", "options": ["should", "would have", "had", "must have"] }] },
+    { "id": "con-105", "level": "A2", "en": "I will be angry if you lie to me again.", "ko": "네가 또 거짓말하면 나는 화가 날 거야.", "tip": "if절은 미래라도 현재시제", "blanks": [{ "answer": "lie", "options": ["lie", "will lie", "lied", "lying"] }] },
+    { "id": "con-106", "level": "A2", "en": "If I had a car, I would drive you home.", "ko": "차가 있다면 집까지 태워다 줄 텐데.", "tip": "가정법 과거: If + 과거, would + 원형", "blanks": [{ "answer": "would", "options": ["would", "will", "did", "am"] }] },
+    { "id": "con-107", "level": "B1", "en": "If she knew his number, she would call him.", "ko": "그녀가 그의 번호를 안다면 전화할 텐데.", "tip": "현재 사실 반대 → if절에 과거시제", "blanks": [{ "answer": "knew", "options": ["knew", "knows", "has known", "will know"] }] },
+    { "id": "con-108", "level": "B1", "en": "I would buy that house if it were cheaper.", "ko": "그 집이 더 싸다면 살 텐데.", "tip": "가정법 과거의 be동사는 were", "blanks": [{ "answer": "were", "options": ["were", "is", "will be", "has been"] }] },
+    { "id": "con-109", "level": "B1", "en": "If we had left earlier, we wouldn't have missed the flight.", "ko": "더 일찍 출발했다면 비행기를 놓치지 않았을 텐데.", "tip": "가정법 과거완료: If + had p.p.", "blanks": [{ "answer": "had left", "options": ["had left", "left", "have left", "would leave"] }] },
+    { "id": "con-110", "level": "B1", "en": "I wish I lived closer to my office.", "ko": "회사 가까이에 살면 좋을 텐데.", "tip": "I wish + 과거: 현재와 반대되는 소망", "blanks": [{ "answer": "lived", "options": ["lived", "live", "will live", "am living"] }] },
+    { "id": "con-111", "level": "B1", "en": "Take an umbrella in case it rains.", "ko": "비가 올 경우에 대비해 우산을 가져가.", "tip": "in case: ~할 경우에 대비해", "blanks": [{ "answer": "in case", "options": ["in case", "unless", "even if", "so that"] }] },
+    { "id": "con-112", "level": "B1", "en": "If I were taller, I could play basketball better.", "ko": "키가 더 크다면 농구를 더 잘할 수 있을 텐데.", "tip": "가정법 과거: could + 동사원형", "blanks": [{ "answer": "could", "options": ["could", "can", "will", "have"] }] },
+    { "id": "con-113", "level": "B1", "en": "She would have come to the party if you had invited her.", "ko": "네가 초대했다면 그녀는 파티에 왔을 텐데.", "tip": "주절: would have p.p.", "blanks": [{ "answer": "would have come", "options": ["would have come", "will come", "would come", "had come"] }] },
+    { "id": "con-114", "level": "B1", "en": "You can borrow my bike as long as you return it.", "ko": "돌려주기만 하면 내 자전거를 빌려 가도 돼.", "tip": "as long as: ~하기만 하면", "blanks": [{ "answer": "as long as", "options": ["as long as", "unless", "as if", "so that"] }] },
+    { "id": "con-115", "level": "B1", "en": "If only I had more free time!", "ko": "자유 시간이 더 있으면 좋을 텐데!", "tip": "If only + 과거: ~라면 좋을 텐데", "blanks": [{ "answer": "If only", "options": ["If only", "Even if", "As if", "Unless"] }] },
+    { "id": "con-116", "level": "B1", "en": "If you had told me earlier, I could have helped you.", "ko": "더 일찍 말해 줬다면 내가 도와줄 수 있었을 텐데.", "tip": "과거 사실 반대 → if절에 had p.p.", "blanks": [{ "answer": "had told", "options": ["had told", "told", "have told", "will tell"] }] },
+    { "id": "con-117", "level": "B2", "en": "If I had taken the job, I would be living in Tokyo now.", "ko": "그 일자리를 받아들였다면 나는 지금 도쿄에 살고 있을 텐데.", "tip": "혼합가정: If + had p.p., would + 원형 (now)", "blanks": [{ "answer": "would be living", "options": ["would be living", "will live", "would have lived", "am living"] }] },
+    { "id": "con-118", "level": "B2", "en": "Were I in your position, I would apologize.", "ko": "내가 네 입장이라면 사과할 텐데.", "tip": "If 생략 도치: Were + 주어", "blanks": [{ "answer": "Were", "options": ["Were", "If", "Had", "Am"] }] },
+    { "id": "con-119", "level": "B2", "en": "Had I known about the traffic, I would have taken the subway.", "ko": "차가 막히는 걸 알았다면 지하철을 탔을 텐데.", "tip": "If 생략 도치: Had + 주어 + p.p.", "blanks": [{ "answer": "Had", "options": ["Had", "If", "Have", "Did"] }] },
+    { "id": "con-120", "level": "B2", "en": "But for her advice, I would have made a big mistake.", "ko": "그녀의 조언이 없었다면 나는 큰 실수를 했을 것이다.", "tip": "But for: ~이 없었다면 (= Without)", "blanks": [{ "answer": "But for", "options": ["But for", "Except", "Instead of", "Because of"] }] },
+    { "id": "con-121", "level": "B2", "en": "Supposing you missed the last bus, how would you get home?", "ko": "막차를 놓친다면 어떻게 집에 갈 거야?", "tip": "Supposing: 만약 ~라면 (= If)", "blanks": [{ "answer": "Supposing", "options": ["Supposing", "Unless", "Although", "Because"] }] }
+  ]
+}

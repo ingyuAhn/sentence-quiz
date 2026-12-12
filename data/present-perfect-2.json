@@ -1,0 +1,26 @@
+{
+  "topic": "현재완료",
+  "items": [
+    { "id": "pp-101", "level": "A2", "en": "I saw that movie two days ago.", "ko": "나는 이틀 전에 그 영화를 봤다.", "tip": "ago는 과거시제와 함께 (현재완료 X)", "blanks": [{ "answer": "saw", "options": ["saw", "have seen", "see", "seeing"] }] },
+    { "id": "pp-102", "level": "A2", "en": "She has never eaten Korean food before.", "ko": "그녀는 전에 한국 음식을 먹어 본 적이 없다.", "tip": "경험의 부정: have never p.p.", "blanks": [{ "answer": "never", "options": ["never", "ever", "yet", "already"] }] },
+    { "id": "pp-103", "level": "A2", "en": "We moved to Busan last year.", "ko": "우리는 작년에 부산으로 이사했다.", "tip": "last year 같은 과거 시점 → 과거시제", "blanks": [{ "answer": "moved", "options": ["moved", "have moved", "move", "moving"] }] },
+    { "id": "pp-104", "level": "A2", "en": "Has the train left yet?", "ko": "기차가 벌써 떠났어?", "tip": "의문문 끝의 yet: 벌써, 이제", "blanks": [{ "answer": "yet", "options": ["yet", "since", "still", "for"] }] },
+    { "id": "pp-105", "level": "A2", "en": "I have known Jisu since we were children.", "ko": "나는 어릴 때부터 지수를 알고 지냈다.", "tip": "since + 과거 시점의 절", "blanks": [{ "answer": "since", "options": ["since", "for", "from", "ago"] }] },
+    { "id": "pp-106", "level": "A2", "en": "How many times have you been to Jeju Island?", "ko": "제주도에 몇 번 가 봤어?", "tip": "경험 횟수: How many times + 현재완료", "blanks": [{ "answer": "times", "options": ["times", "time", "often", "much"] }] },
+    { "id": "pp-107", "level": "B1", "en": "When did you start learning the piano?", "ko": "언제 피아노를 배우기 시작했어?", "tip": "When 의문문은 현재완료 X, 과거시제", "blanks": [{ "answer": "did", "options": ["did", "have", "has", "do"] }] },
+    { "id": "pp-108", "level": "B1", "en": "I have been waiting for you for an hour.", "ko": "나는 한 시간 동안 너를 기다리고 있었다.", "tip": "현재완료진행: have been -ing", "blanks": [{ "answer": "waiting", "options": ["waiting", "waited", "wait", "to wait"] }] },
+    { "id": "pp-109", "level": "B1", "en": "My parents have been married for thirty years.", "ko": "우리 부모님은 결혼하신 지 30년이 되었다.", "tip": "상태의 계속: have been + 형용사", "blanks": [{ "answer": "been", "options": ["been", "be", "being", "were"] }] },
+    { "id": "pp-110", "level": "B1", "en": "She has gone to London, so she isn't here.", "ko": "그녀는 런던에 가 버려서 여기 없다.", "tip": "have gone to: 가 버려서 지금 없다", "blanks": [{ "answer": "gone", "options": ["gone", "been", "went", "go"] }] },
+    { "id": "pp-111", "level": "B1", "en": "I haven't had breakfast yet, so I'm hungry.", "ko": "아직 아침을 안 먹어서 배가 고프다.", "tip": "have not + 과거분사 (had)", "blanks": [{ "answer": "had", "options": ["had", "have", "having", "has"] }] },
+    { "id": "pp-112", "level": "B1", "en": "This is the first time I have tried sushi.", "ko": "초밥을 먹어 보는 건 이번이 처음이다.", "tip": "This is the first time + 현재완료", "blanks": [{ "answer": "tried", "options": ["tried", "try", "tries", "trying"] }] },
+    { "id": "pp-113", "level": "B1", "en": "Somebody has eaten all the cookies in the jar!", "ko": "누가 병에 있던 쿠키를 다 먹어 버렸어!", "tip": "결과: 과거의 행동이 지금까지 영향", "blanks": [{ "answer": "eaten", "options": ["eaten", "ate", "eat", "eating"] }] },
+    { "id": "pp-114", "level": "B1", "en": "Have you heard the news about Minho?", "ko": "민호에 관한 소식 들었어?", "tip": "최근 소식 묻기: Have you heard ~?", "blanks": [{ "answer": "heard", "options": ["heard", "hear", "hearing", "hears"] }] },
+    { "id": "pp-115", "level": "B1", "en": "The kids have been playing outside all afternoon.", "ko": "아이들은 오후 내내 밖에서 놀고 있다.", "tip": "all afternoon + 현재완료진행", "blanks": [{ "answer": "playing", "options": ["playing", "played", "play", "plays"] }] },
+    { "id": "pp-116", "level": "B2", "en": "It's been a long time since I last saw you.", "ko": "마지막으로 너를 본 지 오래됐다.", "tip": "It has been + 기간 + since + 과거", "blanks": [{ "answer": "since", "options": ["since", "for", "ago", "when"] }] },
+    { "id": "pp-117", "level": "B1", "en": "She has written three novels so far.", "ko": "그녀는 지금까지 소설 세 권을 썼다.", "tip": "so far: 지금까지 (현재완료와 함께)", "blanks": [{ "answer": "so far", "options": ["so far", "ago", "last year", "yesterday"] }] },
+    { "id": "pp-118", "level": "B2", "en": "Shakespeare wrote many famous plays.", "ko": "셰익스피어는 유명한 희곡을 많이 썼다.", "tip": "고인의 업적은 과거시제", "blanks": [{ "answer": "wrote", "options": ["wrote", "has written", "writes", "writing"] }] },
+    { "id": "pp-119", "level": "B2", "en": "Have you been crying? Your eyes are red.", "ko": "너 울었어? 눈이 빨개.", "tip": "현재완료진행: 방금까지 한 일의 흔적", "blanks": [{ "answer": "crying", "options": ["crying", "cried", "cry", "cries"] }] },
+    { "id": "pp-120", "level": "B2", "en": "Prices have risen sharply over the past few months.", "ko": "지난 몇 달 동안 물가가 급격히 올랐다.", "tip": "over the past ~: 지난 ~ 동안 (현재완료)", "blanks": [{ "answer": "over", "options": ["over", "ago", "before", "at"] }] },
+    { "id": "pp-121", "level": "B2", "en": "How long ago did you get your driver's license?", "ko": "운전면허를 딴 지 얼마나 됐어?", "tip": "How long ago + 과거시제", "blanks": [{ "answer": "ago", "options": ["ago", "since", "for", "before"] }] }
+  ]
+}
