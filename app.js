@@ -115,7 +115,7 @@ function chooseSet(pool) {
 /* ───────── 퀴즈 진행 ───────── */
 function startSession(list) {
   if (!list.length) return;
-  session = { list: shuffle(list), i: 0, right: 0, wrongs: [] };
+  session = { list: shuffle(list), i: 0, right: 0, results: [] };
   show('quiz');
   renderQuestion();
 }
@@ -133,6 +133,7 @@ function renderQuestion() {
   $('feedback').className = 'feedback hidden';
   $('checkBtn').textContent = '확인';
   $('checkBtn').disabled = true;
+  $('revealBtn').classList.remove('hidden');
 
   $('arrangeBox').classList.toggle('hidden', q.kind !== 'arrange');
   $('blankBox').classList.toggle('hidden', q.kind !== 'blank');
@@ -158,29 +159,34 @@ function renderArrange(q) {
   $('checkBtn').disabled = session.chosen.length !== q.words.length;
 }
 
-function check() {
+// reveal = true: '정답 보기'로 답을 바로 확인 (틀린 것으로 기록돼서 오답노트에 남음)
+function check(reveal = false) {
   const q = session.list[session.i];
-  let correct;
+  let correct = false;
   if (q.kind === 'arrange') {
+    if (reveal) { session.chosen = q.words.map((_, i) => i); renderArrange(q); }
     const built = session.chosen.map((wi) => q.words[wi]).join(' ');
-    correct = built === q.words.join(' ');   // 같은 단어가 두 번 나와도 문자열로 비교
-    $('answerArea').classList.add(correct ? 'ok' : 'bad');
+    correct = !reveal && built === q.words.join(' ');   // 같은 단어가 두 번 나와도 문자열로 비교
+    $('answerArea').classList.add(reveal ? 'reveal' : correct ? 'ok' : 'bad');
   } else {
-    correct = session.chosen.toLowerCase() === q.answer.toLowerCase();
+    correct = !reveal && session.chosen.toLowerCase() === q.answer.toLowerCase();
     document.querySelectorAll('.opt').forEach((b) => {
+      b.classList.remove('sel');
       if (b.dataset.opt.toLowerCase() === q.answer.toLowerCase()) b.classList.add('ok');
-      else if (b.dataset.opt === session.chosen) b.classList.add('bad');
+      else if (!reveal && b.dataset.opt === session.chosen) b.classList.add('bad');
     });
     $('gap').textContent = q.answer;
   }
 
   session.answered = true;
   record(q.id, correct);
-  if (correct) session.right++; else session.wrongs.push(q);
+  if (correct) session.right++;
+  session.results.push({ q, correct, revealed: reveal });
 
   const fb = $('feedback');
-  fb.className = 'feedback ' + (correct ? 'ok' : 'bad');
-  $('fbHead').textContent = correct ? '정답!' : '아쉬워요. 정답은';
+  fb.className = 'feedback ' + (reveal ? 'reveal' : correct ? 'ok' : 'bad');
+  $('fbHead').textContent = reveal ? '정답' : correct ? '정답!' : '아쉬워요. 정답은';
+  $('revealBtn').classList.add('hidden');
   $('fbEn').textContent = q.en;
   $('fbTip').textContent = q.tip;
   $('checkBtn').textContent = session.i + 1 < session.list.length ? '다음' : '결과 보기';
@@ -199,8 +205,128 @@ function renderResult() {
   $('scoreBig').textContent = `${session.right} / ${n}`;
   const r = session.right / n;
   $('scoreMsg').textContent = r === 1 ? '완벽해요!' : r >= 0.7 ? '잘했어요. 틀린 문장만 한 번 더 보고 가요.' : '틀린 문제는 오답노트에 저장됐어요.';
-  $('wrongList').innerHTML = session.wrongs.map((q) =>
-    `<li><div class="en">${esc(q.en)}</div><div class="k">${esc(q.ko)}${q.tip ? ' · ' + esc(q.tip) : ''}</div></li>`).join('');
+  // 이번 세트 전체 정답을 한 번에: 맞힘 ✓ / 틀림 ✗ / 정답 보기 👀
+  $('wrongList').innerHTML = session.results.map(({ q, correct, revealed }) => {
+    const mark = correct ? '✓' : revealed ? '👀' : '✗';
+    const en = q.kind === 'blank'
+      ? `${esc(q.before)}<u>${esc(q.answer)}</u>${esc(q.after)}`
+      : esc(q.en);
+    return `<li class="${correct ? 'ok' : 'bad'}"><span class="mark">${mark}</span><div>
+      <div class="en">${en}</div>
+      <div class="k">${esc(q.ko)}${q.tip ? ' · ' + esc(q.tip) : ''}</div></div></li>`;
+  }).join('');
+}
+
+/* ───────── 문장 배열 드래그 ─────────
+   모바일: 단어를 길게 누르면(0.25초) 들려서 원하는 위치로 옮길 수 있음
+   PC: 마우스로 끌면 바로 드래그
+   - 아래 단어 → 위 원하는 자리에 끼워 넣기
+   - 위 단어 → 위에서 순서 바꾸기, 위 영역 밖에 놓으면 다시 아래로 */
+const LONG_PRESS_MS = 250;
+const drag = { state: 'idle', droppedAt: 0 };
+
+function startPress(e) {
+  if (!session || session.answered || e.button > 0) return;
+  const tok = e.target.closest('.tok');
+  if (!tok || tok.classList.contains('used')) return;
+  const fromAnswer = tok.parentElement.id === 'answerArea';
+  Object.assign(drag, {
+    state: 'pressing', tok, fromAnswer, touch: e.pointerType !== 'mouse',
+    wi: fromAnswer ? session.chosen[+tok.dataset.pos] : +tok.dataset.wi,
+    pos: fromAnswer ? +tok.dataset.pos : -1,
+    x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY,
+  });
+  if (drag.touch) drag.timer = setTimeout(activateDrag, LONG_PRESS_MS);
+  document.addEventListener('pointermove', onDragMove);
+  document.addEventListener('pointerup', endDrag);
+  document.addEventListener('pointercancel', cancelDrag);
+}
+
+function activateDrag() {
+  if (drag.state !== 'pressing') return;
+  drag.state = 'dragging';
+  const r = drag.tok.getBoundingClientRect();
+  drag.dx = drag.x - r.left; drag.dy = drag.y - r.top;
+  drag.ghost = drag.tok.cloneNode(true);
+  drag.ghost.className = 'tok ghost';
+  drag.ghost.style.width = r.width + 'px';
+  document.body.appendChild(drag.ghost);
+  drag.tok.classList.add('dragging');
+  drag.ph = document.createElement('span');
+  drag.ph.className = 'ph';
+  navigator.vibrate?.(15);
+  moveGhost();
+}
+
+function onDragMove(e) {
+  drag.x = e.clientX; drag.y = e.clientY;
+  if (drag.state === 'pressing') {
+    const moved = Math.hypot(drag.x - drag.x0, drag.y - drag.y0);
+    if (!drag.touch && moved > 6) activateDrag();          // 마우스: 끌기 시작하면 바로
+    else if (drag.touch && moved > 10) cancelDrag();       // 터치: 길게 누르기 전에 움직이면 취소
+    return;
+  }
+  if (drag.state !== 'dragging') return;
+  e.preventDefault();
+  moveGhost();
+}
+
+function moveGhost() {
+  drag.ghost.style.transform = `translate(${drag.x - drag.dx}px, ${drag.y - drag.dy}px)`;
+  const area = $('answerArea');
+  if (overAnswer()) {
+    const ref = insertBeforeEl();
+    if (ref) area.insertBefore(drag.ph, ref); else area.appendChild(drag.ph);
+  } else drag.ph.remove();
+}
+
+function overAnswer() {
+  const r = $('answerArea').getBoundingClientRect();
+  return drag.x >= r.left - 20 && drag.x <= r.right + 20 && drag.y >= r.top - 20 && drag.y <= r.bottom + 20;
+}
+
+// 손가락 위치 기준으로 어느 단어 앞에 끼울지 (줄바꿈 고려)
+function insertBeforeEl() {
+  const toks = [...$('answerArea').querySelectorAll('.tok:not(.dragging)')];
+  return toks.find((t) => {
+    const r = t.getBoundingClientRect();
+    return drag.y < r.top || (drag.y <= r.bottom && drag.x < r.left + r.width / 2);
+  }) || null;
+}
+
+function endDrag() {
+  const wasDragging = drag.state === 'dragging';
+  if (wasDragging) {
+    const chosen = session.chosen.slice();
+    if (drag.fromAnswer) chosen.splice(drag.pos, 1);
+    if (overAnswer()) {
+      // 자리표시(ph) 앞에 있는 단어 수 = 끼워 넣을 위치
+      let idx = 0;
+      for (const el of $('answerArea').children) {
+        if (el === drag.ph) break;
+        if (el.classList.contains('tok') && !el.classList.contains('dragging')) idx++;
+      }
+      chosen.splice(idx, 0, drag.wi);
+    }
+    session.chosen = chosen;
+    drag.droppedAt = Date.now();
+  }
+  cleanupDrag();
+  // 그냥 탭이었으면 다시 그리지 않음 (그래야 click이 정상으로 들어옴)
+  if (wasDragging) renderArrange(session.list[session.i]);
+}
+
+function cancelDrag() { cleanupDrag(); if (drag.wasDragging) renderArrange(session.list[session.i]); }
+
+function cleanupDrag() {
+  clearTimeout(drag.timer);
+  drag.wasDragging = drag.state === 'dragging';
+  drag.ghost?.remove(); drag.ph?.remove();
+  drag.tok?.classList.remove('dragging');
+  Object.assign(drag, { state: 'idle', ghost: null, ph: null, tok: null });
+  document.removeEventListener('pointermove', onDragMove);
+  document.removeEventListener('pointerup', endDrag);
+  document.removeEventListener('pointercancel', cancelDrag);
 }
 
 /* ───────── 발음 (브라우저 내장 TTS) ───────── */
@@ -249,17 +375,25 @@ function bind() {
   $('homeBtn').onclick = () => { show('home'); renderHome(); };
   $('speakBtn').onclick = () => speak(session.list[session.i].en);
 
-  // 문장 배열: 아래 단어 → 위로, 위 단어 → 다시 아래로
+  // 문장 배열: 아래 단어 → 위로, 위 단어 → 다시 아래로 (탭)
+  // 드래그 직후에 따라오는 click은 무시
   $('bankArea').onclick = (e) => {
+    if (Date.now() - drag.droppedAt < 400) return;
     const b = e.target.closest('.tok'); if (!b || session.answered || b.classList.contains('used')) return;
     session.chosen.push(+b.dataset.wi);
     renderArrange(session.list[session.i]);
   };
   $('answerArea').onclick = (e) => {
+    if (Date.now() - drag.droppedAt < 400) return;
     const b = e.target.closest('.tok'); if (!b || session.answered) return;
     session.chosen.splice(+b.dataset.pos, 1);
     renderArrange(session.list[session.i]);
   };
+  $('answerArea').addEventListener('pointerdown', startPress);
+  $('bankArea').addEventListener('pointerdown', startPress);
+  // 길게 누를 때 뜨는 메뉴/텍스트 선택 막기
+  $('arrangeBox').addEventListener('contextmenu', (e) => e.preventDefault());
+
   // 빈칸: 보기 선택
   $('options').onclick = (e) => {
     const b = e.target.closest('.opt'); if (!b || session.answered) return;
@@ -270,6 +404,7 @@ function bind() {
   };
 
   $('checkBtn').onclick = () => (session.answered ? next() : check());
+  $('revealBtn').onclick = () => { if (!session.answered) check(true); };
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && !$('quiz').classList.contains('hidden') && !$('checkBtn').disabled) $('checkBtn').click();
     if (e.key === 'Backspace' && session && !session.answered && session.list[session.i].kind === 'arrange' && session.chosen.length) {
