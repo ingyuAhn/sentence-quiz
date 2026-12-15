@@ -217,6 +217,26 @@ function renderResult() {
   }).join('');
 }
 
+/* ───────── 진동 ─────────
+   안드로이드: Vibration API
+   아이폰: Vibration API가 없어서, iOS 18+ Safari의 스위치 체크박스 햅틱을 이용 (구버전은 진동 없음) */
+let iosHapticLabel = null;
+function haptic(ms = 10) {
+  if (navigator.vibrate) { navigator.vibrate(ms); return; }
+  if (!iosHapticLabel) {
+    iosHapticLabel = document.createElement('label');
+    iosHapticLabel.setAttribute('aria-hidden', 'true');
+    iosHapticLabel.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0;pointer-events:none;';
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.setAttribute('switch', '');
+    input.tabIndex = -1;
+    iosHapticLabel.appendChild(input);
+    document.body.appendChild(iosHapticLabel);
+  }
+  iosHapticLabel.click();
+}
+
 /* ───────── 문장 배열 드래그 ─────────
    모바일: 단어를 길게 누르면(0.25초) 들려서 원하는 위치로 옮길 수 있음
    PC: 마우스로 끌면 바로 드래그
@@ -254,7 +274,7 @@ function activateDrag() {
   drag.tok.classList.add('dragging');
   drag.ph = document.createElement('span');
   drag.ph.className = 'ph';
-  navigator.vibrate?.(15);
+  haptic(15);
   moveGhost();
 }
 
@@ -310,6 +330,7 @@ function endDrag() {
     }
     session.chosen = chosen;
     drag.droppedAt = Date.now();
+    haptic();
   }
   cleanupDrag();
   // 그냥 탭이었으면 다시 그리지 않음 (그래야 click이 정상으로 들어옴)
@@ -381,12 +402,14 @@ function bind() {
     if (Date.now() - drag.droppedAt < 400) return;
     const b = e.target.closest('.tok'); if (!b || session.answered || b.classList.contains('used')) return;
     session.chosen.push(+b.dataset.wi);
+    haptic();
     renderArrange(session.list[session.i]);
   };
   $('answerArea').onclick = (e) => {
     if (Date.now() - drag.droppedAt < 400) return;
     const b = e.target.closest('.tok'); if (!b || session.answered) return;
     session.chosen.splice(+b.dataset.pos, 1);
+    haptic();
     renderArrange(session.list[session.i]);
   };
   $('answerArea').addEventListener('pointerdown', startPress);
